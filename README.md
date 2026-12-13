@@ -27,6 +27,11 @@ A MiSTer FPGA core for Data East's Lemmings arcade hardware (DE-0357, MAME's
 
 ## History
 
+**20261212**, `releases/Arcade-Lemmings_20261212.rbf`: commit 3121b41, default fitter seed, `Lemmings`
+revision. Worst slack per clock: `clk_sys` setup +2.860 ns, hold +0.177 ns; every other clock above
+that. MiSTer framework (`sys/`) updated to the current template (`hps_io`'s analog triggers and
+optional force feedback, the triple-buffered `arcade_video` fix); no core changes.
+
 **20261108**, `releases/Arcade-Lemmings_20261108.rbf`: commit ad96fd7, default fitter seed, `Lemmings`
 revision. Worst slack per clock: `clk_sys` setup +2.860 ns, hold +0.177 ns; HDMI setup +0.553 ns;
 every other clock above that. First release.
